@@ -1,6 +1,6 @@
 // Reads the Codex setup into the panel's items, indexed with what the writes need (refs). Read-only.
 // Every format here is cited in the comment block at the top of ./index.ts.
-import { parse } from 'smol-toml'
+import { parse } from '../../vendor/smol-toml/index.js'
 import type { Item, Scope } from '../../adapters/view.ts'
 import {
   admitMcp,

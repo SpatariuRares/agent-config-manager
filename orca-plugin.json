@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "agent-config-manager",
   "name": "Agent Config Manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "See your Claude Code setup in one place: plugins, skills, agents, MCP servers and hooks.",
   "engines": {
     "orca": ">=1.4.246"
