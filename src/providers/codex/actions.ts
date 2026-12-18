@@ -22,7 +22,7 @@ import {
   type FileSystem,
   type ProviderDeps
 } from '../toolkit.ts'
-import { parse } from 'smol-toml'
+import { parse } from '../../vendor/smol-toml/index.js'
 import { addableServer, CODEX_ADD } from './mcp-add.ts'
 import { agentDir, codexBackups, codexMcpConfig, codexPaths, destinationDir, readCodex, skillDirs, usableServerName, type CodexRead, type Ref } from './read.ts'
 import type { Admitted, Json } from '../toolkit.ts'
